@@ -26,7 +26,15 @@ Books are matched by Calibre's internal ID, then ISBN and other store IDs, then 
 
 ## Install
 
-Run `./build.sh`, then in Calibre: Preferences → Plugins → Load plugin from file → `pi-sync-check.zip`, and restart.
+1. Download `pi-sync-check.zip` from the [latest release](https://github.com/philnewman/calibre-pi-sync-check/releases/latest). Don't unzip it.
+2. In Calibre, open Preferences → Plugins → Load plugin from file, and choose the zip.
+3. Restart Calibre. If there's no Pi Sync Check button, add it in Preferences → Toolbars & menus.
+
+Made for Calibre 6 or later; tested on 9.21 on macOS.
+
+## Build
+
+`./build.sh` makes `pi-sync-check.zip` from the source.
 
 ## Test
 
